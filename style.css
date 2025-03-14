@@ -1,0 +1,26 @@
+.sectop{
+    background-color: hsl(25, 80%, 56%);
+    padding: auto;
+}
+.myh1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 200%;
+    color: white
+}
+.myh2{
+    text-align: center;
+    font-size: 150%;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.secbot{
+    background-color: hsl(25, 80%, 56%);
+    padding: auto
+}
+.both2{
+    text-align: left;
+    font-size: 150%;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
